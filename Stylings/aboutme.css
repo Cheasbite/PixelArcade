@@ -7,5 +7,5 @@
 }
 
 .page-about h1 {
-  text-shadow: 0 0 18px var(--shadow-lg);
+  text-shadow: 0 0 18px rgba(128, 196, 233, 0.2);
 }
