@@ -104,3 +104,44 @@
     width: 100%;
   }
 }
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #2d4163;
+}
+
+caption {
+  padding: 10px;
+  color: #80c4e9;
+  font-weight: 600;
+}
+
+th,
+td {
+  padding: 0.75em 1em;
+  border: 1px solid rgba(128, 196, 233, 0.2);
+  text-align: left;
+}
+
+thead,
+tfoot {
+  background-color: #1e2a6b;
+}
+
+th {
+  color: #22d3ee;
+}
+
+/* Every second row is a little darker; the row under the mouse lights up */
+tbody tr:nth-child(even) {
+  background-color: #263756;
+}
+
+tbody tr:hover {
+  background-color: #36507a;
+}
+
