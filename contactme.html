@@ -57,6 +57,101 @@
 
       <h2>Found a Problem?</h2>
       <p>If a game does not load, open an issue on our GitHub page and tell us which game and which browser you used.</p>
+      <h2>Send Us Feedback</h2>
+      <p>Tell us what you think of PixelArcade or which game you want us to add.</p>
+
+   
+      <form action="mailto:2026520tang@aupp.edu.kh" method="get">
+
+        <fieldset>
+          <legend>Your Info</legend>
+
+          <div class="form-row">
+            <label for="name">Name:</label>
+            <input class="field" type="text" id="name" name="name">
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email:</label>
+            <input class="field" type="email" id="email" name="email">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Message</legend>
+
+          <div class="form-row">
+            <label for="topic">Topic:</label>
+            <select class="field" id="topic" name="topic">
+              <option>General feedback</option>
+              <option>A game does not load</option>
+              <option>Suggest a new game</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message:</label>
+            <textarea class="field" id="message" name="message" rows="5"></textarea>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>How do you like PixelArcade?</legend>
+          <div class="choices">
+            <div class="choice">
+              <input type="radio" id="rate-great" name="rating" value="great">
+              <label for="rate-great">Great</label>
+            </div>
+            <div class="choice">
+              <input type="radio" id="rate-good" name="rating" value="good">
+              <label for="rate-good">Good</label>
+            </div>
+            <div class="choice">
+              <input type="radio" id="rate-okay" name="rating" value="okay">
+              <label for="rate-okay">Okay</label>
+            </div>
+            <div class="choice">
+              <input type="radio" id="rate-poor" name="rating" value="poor">
+              <label for="rate-poor">Needs work</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Which games do you play?</legend>
+          <div class="choices">
+            <div class="choice">
+              <input type="checkbox" id="play-io" name="plays" value="io">
+              <label for="play-io">.io Games</label>
+            </div>
+            <div class="choice">
+              <input type="checkbox" id="play-action" name="plays" value="action">
+              <label for="play-action">Action &amp; Battle</label>
+            </div>
+            <div class="choice">
+              <input type="checkbox" id="play-racing" name="plays" value="racing">
+              <label for="play-racing">Racing &amp; Driving</label>
+            </div>
+            <div class="choice">
+              <input type="checkbox" id="play-puzzle" name="plays" value="puzzle">
+              <label for="play-puzzle">Puzzle &amp; Brain</label>
+            </div>
+            <div class="choice">
+              <input type="checkbox" id="play-sports" name="plays" value="sports">
+              <label for="play-sports">Sports</label>
+            </div>
+            <div class="choice">
+              <input type="checkbox" id="play-strategy" name="plays" value="strategy">
+              <label for="play-strategy">Strategy &amp; Idle</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <button class="btn" type="submit">Send Message</button>
+        <button class="btn btn-clear" type="reset">Clear</button>
+
+      </form>
 
     </main>
 
