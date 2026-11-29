@@ -21,7 +21,19 @@
   margin-top: 10px;
   color: #22d3ee;
 }
+@keyframes blink {
+  0% {
+    opacity: 1;
+  }
 
+  50% {
+    opacity: 0.4;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
 .hero p {
   max-width: 520px;
   margin: 22px 0 26px;
@@ -122,4 +134,23 @@
   .stats {
     gap: 30px;
   }
+}
+.music {
+  padding-top: 30px;
+  text-align: center;
+}
+
+.music h2 {
+  font-size: 0.875rem;
+  margin-bottom: 12px;
+}
+
+.music p {
+  margin-bottom: 12px;
+  color: #80c4e9;
+}
+
+.music audio {
+  width: 100%;
+  max-width: 420px;
 }
