@@ -11,3 +11,80 @@
 .page-contact li a {
   word-break: break-word;
 }
+.page-contact form {
+  max-width: 700px;
+  margin-top: 16px;
+}
+
+.page-contact fieldset {
+  margin-bottom: 18px;
+  padding: 16px 18px;
+  border: 1px solid rgba(128, 196, 233, 0.4);
+  border-radius: 12px;
+  background-color: #2d4163;
+}
+
+.page-contact legend {
+  padding: 0 10px;
+  color: #22d3ee;
+  font-weight: 700;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.form-row label {
+  color: #d0dae8;
+  font-weight: 600;
+}
+
+.field {
+  width: 100%;
+  padding: 0.6em 0.8em;
+  border: 2px solid rgba(128, 196, 233, 0.4);
+  border-radius: 8px;
+  background-color: #1c253a;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+.field:hover {
+  border-color: #80c4e9;
+}
+
+.field:focus {
+  border-color: #22d3ee;
+}
+
+.choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+}
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.choice label {
+  color: #d0dae8;
+}
+
+.page-contact button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.btn-clear {
+  margin-left: 8px;
+  background-color: transparent;
+  border-color: #80c4e9;
+  color: #80c4e9;
+}
